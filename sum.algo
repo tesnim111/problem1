@@ -1,0 +1,24 @@
+ALGORITHM sum 
+VAR
+   A: array of size n
+   B: array of size m
+   S : INTEGR:=0
+BEGIN
+for i in range(n):
+    found = False
+    for j in range(m):
+        if A[i] == B[j]:
+            found = True
+            break
+    if not found:
+        S+= A[i]
+for i in range(m):
+    found = False
+    for j in range(n):
+        if B[i] == A[j]:
+            found = True
+            break
+    if not found:
+        S += B[i]
+
+print(sum)
